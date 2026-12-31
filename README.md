@@ -2,6 +2,8 @@
 
 A single-file, zero-dependency HTML5 Canvas 2D animation that renders a slowly spinning 3D bouquet of **12 glowing red roses** crafted entirely from the letters of a customizable name (`REN` by default).
 
+**[Live Demo →](https://elango74.github.io/Dig-flower/)**
+
 ## Features
 
 - **Single HTML file, no libraries** — works completely offline in any desktop or mobile browser.
@@ -35,9 +37,13 @@ python -m http.server 8000
 
 Then visit `http://localhost:8000`.
 
-## Deploy on GitHub Pages
+## Live Deployment
 
-1. Push this repository (`index.html` and `README.md`) to GitHub.
-2. Go to **Settings → Pages**.
-3. Under **Build and deployment**, select **Deploy from a branch**, pick `main` and `/ (root)`, then click **Save**.
-4. Your live bouquet URL will be published at `https://<username>.github.io/<repo-name>/`.
+Hosted via **GitHub Pages** from the `main` branch (`/` root):
+
+**https://elango74.github.io/Dig-flower/**
+
+To deploy your own fork:
+1. Go to **Settings → Pages** in your forked repository.
+2. Under **Build and deployment**, select **Deploy from a branch**, pick `main` and `/ (root)`, then click **Save**.
+3. Your live bouquet URL will be published at `https://<username>.github.io/<repo-name>/`.
